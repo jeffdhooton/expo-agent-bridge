@@ -8,7 +8,9 @@ import { registerGetNavStateTool } from "./tools/get-nav-state.js";
 import { registerGetNetworkLogTool } from "./tools/get-network-log.js";
 import { registerGetRoutesTool } from "./tools/get-routes.js";
 import { registerGetStoreStateTool } from "./tools/get-store-state.js";
+import { registerExpoInstallTool } from "./tools/expo-install.js";
 import { registerListDevicesTool } from "./tools/list-devices.js";
+import { registerOpenDevtoolsTool } from "./tools/open-devtools.js";
 import { registerScreenshotTool } from "./tools/screenshot.js";
 import { registerTapTool } from "./tools/tap.js";
 
@@ -21,10 +23,12 @@ const server = new McpServer({
 
 const plugin = new PluginClient(PLUGIN_PORT);
 
-// simctl-only tools (work without plugin)
+// Standalone tools (work without plugin)
 registerScreenshotTool(server);
 registerTapTool(server);
 registerListDevicesTool(server);
+registerOpenDevtoolsTool(server);
+registerExpoInstallTool(server);
 
 // Plugin-dependent tools
 registerFindViewTool(server, plugin);
