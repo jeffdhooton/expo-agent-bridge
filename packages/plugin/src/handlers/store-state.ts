@@ -1,4 +1,4 @@
-import { getStoreState } from "../store-registry.js";
+import { getStoreState } from "../store-registry";
 
 export function handleGetStoreState(params: {
   store?: string;

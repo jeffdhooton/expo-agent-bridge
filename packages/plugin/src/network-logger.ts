@@ -1,4 +1,4 @@
-import type { NetworkEntry } from "./types.js";
+import type { NetworkEntry } from "./types";
 
 const MAX_BUFFER_SIZE = 200;
 const MAX_BODY_PREVIEW = 4096;

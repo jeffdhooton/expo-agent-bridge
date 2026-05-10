@@ -1,4 +1,4 @@
-import { getNetworkLog } from "../network-logger.js";
+import { getNetworkLog } from "../network-logger";
 
 export function handleGetNetworkLog(params: {
   limit?: number;

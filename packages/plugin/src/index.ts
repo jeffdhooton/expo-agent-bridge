@@ -1,3 +1,3 @@
-export { AgentBridge } from "./AgentBridge.js";
-export { registerStore } from "./store-registry.js";
-export type { BridgeRequest, BridgeResponse, ViewInfo, NavState, NetworkEntry } from "./types.js";
+export { AgentBridge } from "./AgentBridge";
+export { registerStore } from "./store-registry";
+export type { BridgeRequest, BridgeResponse, ViewInfo, NavState, NetworkEntry } from "./types";

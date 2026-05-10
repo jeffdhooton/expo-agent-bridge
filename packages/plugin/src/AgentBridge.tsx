@@ -1,12 +1,12 @@
 import { useEffect, useRef, useCallback } from "react";
-import type { BridgeRequest, BridgeResponse } from "./types.js";
-import { handleGetNavState } from "./handlers/nav-state.js";
-import { handleGetStoreState } from "./handlers/store-state.js";
-import { handleGetNetworkLog } from "./handlers/network-log.js";
-import { handleGetRoutes } from "./handlers/routes.js";
-import { handleGetLogs, startLogCapture, stopLogCapture } from "./handlers/logs.js";
-import { handleFindView } from "./handlers/find-view.js";
-import { patchFetch, unpatchFetch } from "./network-logger.js";
+import type { BridgeRequest, BridgeResponse } from "./types";
+import { handleGetNavState } from "./handlers/nav-state";
+import { handleGetStoreState } from "./handlers/store-state";
+import { handleGetNetworkLog } from "./handlers/network-log";
+import { handleGetRoutes } from "./handlers/routes";
+import { handleGetLogs, startLogCapture, stopLogCapture } from "./handlers/logs";
+import { handleFindView } from "./handlers/find-view";
+import { patchFetch, unpatchFetch } from "./network-logger";
 
 interface AgentBridgeProps {
   port?: number;

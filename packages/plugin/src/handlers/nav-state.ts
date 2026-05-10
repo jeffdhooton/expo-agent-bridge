@@ -1,4 +1,4 @@
-import type { NavState } from "../types.js";
+import type { NavState } from "../types";
 
 type NavigationState = {
   index: number;

@@ -1,4 +1,4 @@
-import type { ViewInfo } from "../types.js";
+import type { ViewInfo } from "../types";
 
 export async function handleFindView(params: {
   testID: string;
