@@ -1,0 +1,5 @@
+{
+  "name": "expo-agent-bridge",
+  "private": true,
+  "workspaces": ["packages/*"]
+}
