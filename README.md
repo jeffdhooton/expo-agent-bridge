@@ -198,3 +198,7 @@ Contributions welcome. The main areas for improvement:
 ## License
 
 MIT
+
+---
+
+Built by [Jeff Hooton](https://hooton.codes/) · [GitHub](https://github.com/jeffdhooton)
